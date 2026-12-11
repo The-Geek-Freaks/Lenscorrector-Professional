@@ -173,6 +173,14 @@
    - Clear cache if needed
    - Reload OBS if necessary
 
+## ☕ Donate
+
+Lenscorrector Professional is free and open source. If it saves you time, you can support further development:
+
+- [Ko-fi](https://ko-fi.com/thegeekfreaks)
+- [PayPal](https://thegeekfreaks.de/spenden-2/)
+- [YouTube channel membership](https://www.youtube.com/channel/UCFWYwf9rNEnL3mmNSNXSL3Q/join)
+
 ## 📄 License
 
 This project is licensed under the GPLv3 License - see the LICENSE file for details.
