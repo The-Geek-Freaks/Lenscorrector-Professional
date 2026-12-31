@@ -1,0 +1,65 @@
+[CENTER][SIZE=7][COLOR=#B795F3]LENSCORRECTOR PROFESSIONAL[/COLOR][/SIZE]
+[SIZE=5][COLOR=#9370DB]Lens Distortion Correction Filter for OBS Studio[/COLOR][/SIZE]
+[/CENTER]
+
+[HR][/HR]
+
+[CENTER][SIZE=4][COLOR=#A088E0][B]STRAIGHTEN FISHEYE AND WIDE-ANGLE CAMERAS – ONE LUA SCRIPT, NO DEPENDENCIES[/B][/COLOR][/SIZE][/CENTER]
+
+[SIZE=5][B][COLOR=#9370DB]Description[/COLOR][/B][/SIZE]
+[QUOTE]
+[COLOR=#8A6BBE][SIZE=4]Lenscorrector Professional corrects barrel and pincushion distortion of action cameras, webcams and wide-angle lenses directly in OBS Studio. Pick the focal length of your lens, fine-tune with an alignment grid, compare before and after with a split screen and save the result as a camera profile.[/SIZE][/COLOR]
+[/QUOTE]
+
+[CENTER][IMG]https://raw.githubusercontent.com/The-Geek-Freaks/Lenscorrector-Professional/refs/heads/main/images/before-after.png[/IMG]
+[SIZE=3][I]Before and after[/I][/SIZE][/CENTER]
+
+[B]Third-party notice:[/B] Lenscorrector Professional is an independent script for OBS Studio. It is not part of OBS Studio and is not developed by, affiliated with or endorsed by the OBS Project.
+
+[B]AI disclosure (per the Forum Resource and IP Policy):[/B] This script is built with AI coding assistants operated and directed by the maintainer. Version 2.0.0 was rewritten with substantial assistance from Anthropic Claude (Lua code, the effect shader, the tests and the documentation). Every release is checked by automated tests that run the filter inside a real OBS Studio on Windows (Direct3D 11), Linux and macOS (OpenGL) and compare rendered pixels with a model of the correction. This description was drafted with AI assistance. Bug reports are welcome on the [URL='https://github.com/The-Geek-Freaks/Lenscorrector-Professional/issues']issue tracker[/URL].
+
+[HR][/HR]
+
+[SIZE=6][B][COLOR=#9370DB]Features[/COLOR][/B][/SIZE]
+[LIST]
+[*][B]Focal length presets[/B] from 8 mm (circular fisheye) to 100 mm as a starting point for typical lenses
+[*][B]Manual strength and fine tuning:[/B] negative values correct barrel distortion, positive values pincushion distortion; the optical centre can be moved
+[*][B]Alignment grids:[/B] standard, perspective, diagonal and golden ratio, with square cells, any colour and opacity
+[*][B]Split screen:[/B] original left of a movable line, corrected image right of it
+[*][B]Camera profiles:[/B] save the settings of a camera under a name and load them in any other filter
+[*][B]English and German:[/B] the interface follows the language of OBS and can be switched
+[*][B]Every renderer of OBS:[/B] Direct3D 11 on Windows, OpenGL on Linux and macOS
+[/LIST]
+
+[CENTER][IMG]https://raw.githubusercontent.com/The-Geek-Freaks/Lenscorrector-Professional/refs/heads/main/images/split-screen.png[/IMG]
+[SIZE=3][I]Split screen comparison[/I][/SIZE][/CENTER]
+
+[HR][/HR]
+
+[SIZE=6][B][COLOR=#9370DB]Installation & Usage[/COLOR][/B][/SIZE]
+[LIST=1]
+[*][B]Download[/B] lenscorrector.lua and add it under Tools → Scripts
+[*][B]Add "Lens Correction Pro"[/B] as a filter to your camera source
+[*][B]Choose the focal length[/B] of your lens, switch on the grid and adjust the strength until straight edges are straight
+[*][B]Save a profile[/B] for this camera if you like
+[/LIST]
+
+[B]What is new in 2.0.0:[/B] camera profiles keep every setting (loading a profile used to break the grid), the buttons work on the right filter when several are in use, the interface follows the language of OBS instead of being German for everyone, grid cells are square, no console window flashes on Windows any more. Scenes and profiles of 1.x keep working.
+
+[HR][/HR]
+
+[SIZE=6][B][COLOR=#9370DB]Technical Details[/COLOR][/B][/SIZE]
+[TABLE]
+[TR]
+[TD][B]Languages[/B]
+[SIZE=2]English & German[/SIZE][/TD]
+[TD][B]OBS[/B]
+[SIZE=2]30.0+ (tested with 32.2 and 33.1)[/SIZE][/TD]
+[TD][B]Platforms[/B]
+[SIZE=2]Windows, macOS, Linux[/SIZE][/TD]
+[TD][B]License[/B]
+[SIZE=2]GPL-3.0[/SIZE][/TD]
+[/TR]
+[/TABLE]
+
+[CENTER][URL='https://github.com/The-Geek-Freaks/Lenscorrector-Professional']GitHub[/URL] · [URL='https://github.com/The-Geek-Freaks/Lenscorrector-Professional/blob/main/CHANGELOG.md']Changelog[/URL] · [URL='https://tgf.click/discord']Discord[/URL] · [URL='https://ko-fi.com/thegeekfreaks']Ko-fi[/URL][/CENTER]

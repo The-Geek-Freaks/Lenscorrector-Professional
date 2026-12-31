@@ -20,7 +20,7 @@
   <p><i>Lens correction on a wide-angle camera</i></p>
 </div>
 
-> **AI disclosure** (as required by the [OBS Forum Resource and IP Policy](https://obsproject.com/forum/threads/forum-resource-and-ip-policy.178569/)): this project is built with AI coding assistants operated and directed by the maintainer. Version 2.0.0 was rewritten with substantial assistance from Anthropic Claude (Lua code, the effect shader, the tests in `dev/` and this documentation). Every release is checked by the automated tests described under [Development](#-development), which run the filter inside a real OBS Studio on Linux (OpenGL) and Windows (Direct3D 11). Bug reports are welcome on the [issue tracker](https://github.com/The-Geek-Freaks/Lenscorrector-Professional/issues).
+> **AI disclosure** (as required by the [OBS Forum Resource and IP Policy](https://obsproject.com/forum/threads/forum-resource-and-ip-policy.178569/)): this project is built with AI coding assistants operated and directed by the maintainer. Version 2.0.0 was rewritten with substantial assistance from Anthropic Claude (Lua code, the effect shader, the tests in `dev/` and this documentation). Every release is checked by the automated tests described under [Development](#-development), which run the filter inside a real OBS Studio on Windows (Direct3D 11), Linux and macOS (OpenGL). Bug reports are welcome on the [issue tracker](https://github.com/The-Geek-Freaks/Lenscorrector-Professional/issues).
 
 ## 📑 Table of Contents
 - [✨ Features](#-features)
@@ -41,7 +41,7 @@
 - **Split screen**: the uncorrected image left of a movable line, the corrected image right of it.
 - **Camera profiles**: save the settings of a camera and lens under a name and load them in any other filter.
 - **English and German**: the interface follows the language of OBS and can be switched.
-- **Works with every renderer of OBS**: Direct3D 11 on Windows, OpenGL on Linux and macOS.
+- **Works with every renderer of OBS**: Direct3D 11 on Windows, OpenGL on Linux and macOS, all three tested automatically.
 
 <div align="center">
   <img src="images/grid-standard.png" alt="Standard Grid" width="400"/>
@@ -137,7 +137,7 @@ python dev/effect_to_hlsl.py lenscorrector.lua
 python dev/rig/run_desktop.py --obs C:\path\to\obs-portable --scripts lenscorrector.lua dev/tests/obs_live_check.py
 ```
 
-The live check feeds the filter an image whose colours encode the pixel position, so every output pixel tells where it was read from; that is compared with a Python model of the correction for presets, custom strength, both formulas, an off-centre lens, split screen and all grids. It also drives the dialog and saves and loads profiles. [GitHub Actions](https://github.com/The-Geek-Freaks/Lenscorrector-Professional/actions/workflows/tests.yml) runs all of this on Linux and Windows for every push.
+The live check feeds the filter an image whose colours encode the pixel position, so every output pixel tells where it was read from; that is compared with a Python model of the correction for presets, custom strength, both formulas, an off-centre lens, split screen and all grids. It also drives the dialog and saves and loads profiles. [GitHub Actions](https://github.com/The-Geek-Freaks/Lenscorrector-Professional/actions/workflows/tests.yml) runs all of this on Linux, Windows and macOS for every push.
 
 ## ☕ Donate
 

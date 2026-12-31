@@ -23,7 +23,7 @@ The script was rewritten. The filter id, all setting names, the correction formu
 - Status line under the profile buttons; saving with an empty name overwrites the selected profile.
 - *Automatic* entry in the language list, tooltips for the controls.
 - The shader uses only what Direct3D 11, OpenGL and Metal accept (the grid of 1.x used integer bit operations), and OpenGL, the renderer of OBS on Linux and macOS, is now tested.
-- Tests in `dev/`: offline tests against a mock of the OBS API, and a live check that runs the filter inside a real OBS Studio (Linux/OpenGL in a container, Windows/Direct3D 11 with a portable OBS) and compares rendered pixels with a model of the correction. GitHub Actions runs them for every push.
+- Tests in `dev/`: offline tests against a mock of the OBS API, and a live check that runs the filter inside a real OBS Studio (Linux/OpenGL in a container, Windows/Direct3D 11 with a portable OBS, macOS/OpenGL) and compares rendered pixels with a model of the correction. GitHub Actions runs them for every push.
 - `LICENSE` file (GPL-3.0, as stated in the README since the first release).
 
 ### Removed
