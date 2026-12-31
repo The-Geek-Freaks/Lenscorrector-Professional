@@ -134,7 +134,7 @@ docker run --rm -e RIG_SCRIPTS=lenscorrector.lua -v "$PWD":/work obs-rig dev/tes
 
 # Windows: compile the shader with the Direct3D compiler, then run inside a portable OBS
 python dev/effect_to_hlsl.py lenscorrector.lua
-python dev/rig/run_windows.py --obs C:\path\to\obs-portable --scripts lenscorrector.lua dev/tests/obs_live_check.py
+python dev/rig/run_desktop.py --obs C:\path\to\obs-portable --scripts lenscorrector.lua dev/tests/obs_live_check.py
 ```
 
 The live check feeds the filter an image whose colours encode the pixel position, so every output pixel tells where it was read from; that is compared with a Python model of the correction for presets, custom strength, both formulas, an off-centre lens, split screen and all grids. It also drives the dialog and saves and loads profiles. [GitHub Actions](https://github.com/The-Geek-Freaks/Lenscorrector-Professional/actions/workflows/tests.yml) runs all of this on Linux and Windows for every push.

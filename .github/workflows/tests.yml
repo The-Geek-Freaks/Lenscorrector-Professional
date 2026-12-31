@@ -44,4 +44,4 @@ jobs:
           Expand-Archive (Get-ChildItem obs-dl\*.zip | Select-Object -First 1).FullName -DestinationPath obs-portable
           New-Item obs-portable\portable_mode.txt -ItemType File | Out-Null
       - name: Live check in OBS Studio
-        run: python dev/rig/run_windows.py --obs obs-portable --scripts lenscorrector.lua dev/tests/obs_live_check.py
+        run: python dev/rig/run_desktop.py --obs obs-portable --scripts lenscorrector.lua dev/tests/obs_live_check.py
