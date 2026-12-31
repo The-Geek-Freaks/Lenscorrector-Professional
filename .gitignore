@@ -1,0 +1,7 @@
+# test and build leftovers
+__pycache__/
+*.pyc
+obs-dl/
+obs-portable/
+# camera profiles saved next to the script
+profiles/
