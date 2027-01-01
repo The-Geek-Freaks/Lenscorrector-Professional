@@ -20,7 +20,7 @@
   <p><i>Lens correction on a wide-angle camera</i></p>
 </div>
 
-> **AI disclosure** (as required by the [OBS Forum Resource and IP Policy](https://obsproject.com/forum/threads/forum-resource-and-ip-policy.178569/)): this project is built with AI coding assistants operated and directed by the maintainer. Version 2.0.0 was rewritten with substantial assistance from Anthropic Claude (Lua code, the effect shader, the tests in `dev/` and this documentation). Every release is checked by the automated tests described under [Development](#-development), which run the filter inside a real OBS Studio on Windows (Direct3D 11), Linux and macOS (OpenGL). Bug reports are welcome on the [issue tracker](https://github.com/The-Geek-Freaks/Lenscorrector-Professional/issues).
+> **AI disclosure** (as required by the [OBS Forum Resource and IP Policy](https://obsproject.com/forum/threads/forum-resource-and-ip-policy.178569/)): this project is built with AI coding assistants operated and directed by the maintainer. Version 2.0.0 is a rewrite, written by Anthropic Claude at the maintainer's request and direction: the Lua code, the effect shader, the tests in `dev/`, the CI and this documentation. It was released on the basis of automated tests alone: the tests described under [Development](#-development) run the filter inside a real OBS Studio on Windows (Direct3D 11), Linux and macOS (OpenGL) on every push, on GitHub's virtual machines with software rendering. Bug reports are welcome on the [issue tracker](https://github.com/The-Geek-Freaks/Lenscorrector-Professional/issues).
 
 ## 📑 Table of Contents
 - [✨ Features](#-features)
